@@ -1,0 +1,51 @@
+<div class="container mt-4">
+  <div class="row">
+    <div class="col-md-8 mx-auto">
+      <div class="card shadow-sm">
+        <div class="card-header strawberry-header text-white">
+          <h3 class="card-title mb-0">Things to Do</h3>
+        </div>
+        <div class="card-body p-0">
+          <div *ngIf="(pendingTasks$ | async) as tasks">
+            <ul class="list-group list-group-flush">
+              <li class="list-group-item" *ngFor="let task of tasks">
+                <div *ngIf="editingTaskId !== task.id" class="d-flex justify-content-between align-items-center">
+                  <div class="task-info">
+                    <div class="task-title fw-bold">{{ task.title }}</div>
+                    <small class="task-summary text-muted">{{ task.summary }}</small>
+                  </div>
+                  <div>
+                    <button class="btn btn-sm py-1 px-2" (click)="task.id && onComplete(task.id)">
+                      <div class="choice-two">Completed <i class="fa-solid fa-check"></i></div>
+                    </button>
+                    <button class="btn btn-sm py-1 px-2" (click)="onEdit(task)">
+                      <div class="choice-two">Edit <i class="fa-solid fa-pencil"></i></div>
+                    </button>
+                  </div>
+                </div>
+
+                <!-- Edit Form -->
+                <div *ngIf="editingTaskId === task.id" class="edit-form py-2">
+                  <div class="mb-2">
+                    <input type="text" class="form-control form-control-sm mb-1" [(ngModel)]="editTitle" placeholder="Task Title">
+                    <textarea class="form-control form-control-sm" [(ngModel)]="editSummary" placeholder="Task Summary"></textarea>
+                  </div>
+                  <div class="d-flex justify-content-end gap-2">
+                    <button class="btn btn-sm btn-secondary" (click)="onCancelEdit()">Cancel</button>
+                    <button class="btn btn-sm btn-primary strawberry-btn" (click)="onSaveEdit()">Save</button>
+                  </div>
+                </div>
+              </li>
+            </ul>
+            <div *ngIf="tasks.length === 0" class="text-center py-4 text-muted">
+              No pending tasks.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+

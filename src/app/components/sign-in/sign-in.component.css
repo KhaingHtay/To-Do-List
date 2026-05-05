@@ -1,0 +1,260 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&display=swap');
+
+
+.displayTable {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #ffe0ec 0%, #ffd6e7 30%, #ffeef5 60%, #fff5f9 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+
+.displayTable::after {
+  content: '';
+  position: fixed;
+  bottom: -80px;
+  left: -80px;
+  width: 350px;
+  height: 350px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 180, 210, 0.3) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.displayTableCell {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+
+.authBlock {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1.5px solid rgba(255, 182, 210, 0.4);
+  border-radius: 28px;
+  padding: 42px 44px 32px;
+  max-width: 420px;
+  width: 100%;
+  box-shadow:
+    0 8px 32px rgba(220, 80, 130, 0.12),
+    0 2px 8px rgba(255, 150, 190, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  animation: slideUp 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+  position: relative;
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(30px) scale(0.96); }
+  to   { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.brand-icon {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.brand-icon .icon-wrap {
+  width: 64px;
+  height: 64px;
+  background: linear-gradient(145deg, #ff8fb2, #ff4d8e);
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+  box-shadow: 0 8px 20px rgba(255, 77, 142, 0.35);
+  margin-bottom: 10px;
+  animation: iconBounce 0.6s 0.3s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+
+@keyframes iconBounce {
+  from { opacity: 0; transform: scale(0.5); }
+  to   { opacity: 1; transform: scale(1); }
+}
+
+.brand-icon h3 {
+  font-family: 'Nunito', sans-serif;
+  font-size: 24px;
+  font-weight: 800;
+  color: #c41a6b;
+  margin: 0 0 4px;
+  letter-spacing: -0.3px;
+}
+
+.brand-icon .subtitle {
+  font-size: 13px;
+  color: #f07aaa;
+  font-weight: 500;
+  margin: 0;
+}
+
+.formGroup {
+  margin-bottom: 16px;
+  position: relative;
+}
+
+.input-wrapper {
+  position: relative;
+}
+
+.input-icon {
+  position: absolute;
+  left: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 16px;
+  color: #f07aaa;
+  pointer-events: none;
+  transition: color 0.25s;
+}
+
+.formControl {
+  width: 100%;
+  padding: 14px 16px 14px 44px;
+  border: 2px solid #ffd6e8;
+  border-radius: 14px;
+  font-family: 'Nunito', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  color: #5c1a3a;
+  background: rgba(255, 240, 248, 0.7);
+  outline: none;
+  transition: border-color 0.25s, box-shadow 0.25s, background 0.25s;
+}
+
+.formControl::placeholder {
+  color: #f0a8c5;
+  font-weight: 500;
+}
+
+.formControl:focus {
+  border-color: #ff6fa8;
+  background: #fff5f9;
+  box-shadow: 0 0 0 4px rgba(255, 111, 168, 0.12);
+}
+
+.formControl:focus + .input-icon,
+.input-wrapper:focus-within .input-icon {
+  color: #ff4d8e;
+}
+
+.btn.btnPrimary {
+  width: 100%;
+  padding: 15px 0;
+  border: none;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #ff6fa8 0%, #ff3d82 100%);
+  color: #fff;
+  font-family: 'Nunito', sans-serif;
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: 0.4px;
+  cursor: pointer;
+  /* box-shadow: 0 6px 20px rgba(255, 61, 130, 0.4); */
+  transition: transform 0.2s, box-shadow 0.2s, background 0.2s;
+  position: relative;
+  overflow: hidden;
+}
+
+/* .btn.btnPrimary::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(255,255,255,0.2) 0%, transparent 60%);
+  pointer-events: none;
+} */
+
+.btn.btnPrimary:hover {
+  transform: translateY(-2px);
+  /* box-shadow: 0 10px 28px rgba(255, 61, 130, 0.45); */
+  background: linear-gradient(135deg, #ff5a9e 0%, #e8005f 100%);
+}
+
+/* .btn.btnPrimary:active {
+  transform: translateY(0);
+  box-shadow: 0 4px 12px rgba(255, 61, 130, 0.35);
+} */
+
+.or {
+  text-align: center;
+  display: block;
+  position: relative;
+  margin: 8px 0 0;
+}
+
+.orInner {
+  background: rgba(255, 255, 255, 0.85);
+  color: #f0a8c5;
+  display: inline-block;
+  z-index: 4;
+  position: relative;
+  padding: 0 14px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.or::before {
+  position: absolute;
+  content: '';
+  left: 0;
+  top: 11px;
+  width: 100%;
+  height: 1.5px;
+  background: linear-gradient(90deg, transparent, #ffb6d9, transparent);
+}
+
+.forgotPassword {
+  text-align: center;
+  margin: -4px 0 8px;
+  float: left;
+  width: 100%;
+}
+
+.forgotPassword span {
+  color: #ff6fa8;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-block;
+  padding-top: 14px;
+  transition: color 0.2s;
+  text-decoration: none;
+}
+
+.forgotPassword span:hover {
+  color: #e8005f;
+  text-decoration: underline;
+}
+
+.redirectToLogin {
+  padding: 14px 0 0;
+  text-align: center;
+  font-size: 13.5px;
+  font-weight: 600;
+  display: block;
+  color: #f0a8c5;
+}
+
+.redirectToLogin .redirect {
+  cursor: pointer;
+  color: #ff4d8e;
+  font-weight: 800;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.redirectToLogin .redirect:hover {
+  color: #c41a6b;
+  text-decoration: underline;
+}
+

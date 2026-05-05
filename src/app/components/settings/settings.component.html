@@ -1,0 +1,47 @@
+<div class="container mt-4">
+  <div class="row">
+    <div class="col-md-6 mx-auto">
+      <div class="card shadow-sm border-0 settings-card">
+        <div class="card-header strawberry-header text-white">
+          <h3 class="card-title">Settings</h3>
+        </div>
+        <div class="card-body">
+          <div class="settings-group mb-4">
+            <h6 class="strawberry-text text-uppercase small fw-bold mb-3">General</h6>
+            <div class="d-flex justify-content-between align-items-center py-2">
+              <span class="settings-label">Theme<i class="fa-solid fa-palette ms-2"></i></span>
+              <span class="text-muted">Strawberry Milk (Active)</span>
+            </div>
+            <div class="d-flex justify-content-between align-items-center py-3 border-top" style="border-color: var(--strawberry-bg-hover) !important;">
+              <span class="settings-label">Push Notifications<i class="fa-solid fa-bell ms-2"></i></span>
+              <label class="switch">
+                <input type="checkbox" checked>
+                <span class="slider round"></span>
+              </label>
+            </div>
+          </div>
+
+          <div class="settings-group mb-4">
+            <h6 class="strawberry-text text-uppercase small fw-bold mb-3">Account</h6>
+            <div class="list-group list-group-flush">
+              <button class="list-group-item  themed-item d-flex justify-content-between align-items-center">
+                <span>Change Email<i class="fa-solid fa-envelope me-2"></i></span>
+                <i class="fa-solid fa-angle-right"></i>
+              </button>
+              <button class="list-group-item  themed-item d-flex justify-content-between align-items-center">
+                <span>Change Password<i class="fa-solid fa-lock me-2"></i></span>
+                <i class="fa-solid fa-angle-right"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- <div class="mt-5">
+            <button (click)="authService.SignOut()" class="btn-premium w-100 py-3">
+              Log Out <i class="fa-solid fa-right-from-bracket me-2"></i> 
+            </button>
+          </div> -->
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

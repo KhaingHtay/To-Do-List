@@ -1,0 +1,37 @@
+<div class="dashboard-whole">
+  <div class="sidebar">
+    <ul class="sidebar-menu">
+      <li>
+        <a [routerLink]="['/dashboard/to-do-lists']" routerLinkActive="active">
+          <i class="fa-solid fa-plus-circle"></i> <span>To-Do Lists</span>
+        </a>
+      </li>
+      <li>
+        <a [routerLink]="['/dashboard/things-to-do']" routerLinkActive="active">
+          <i class="fa-solid fa-list-ul"></i><span>Things to Do</span>
+        </a>
+      </li>
+      <li>
+        <a [routerLink]="['/dashboard/complete-tasks']" routerLinkActive="active">
+          <i class="fa-solid fa-circle-check"></i>
+          <span>Completed Tasks</span>
+        </a>
+      </li>
+      <li>
+        <a [routerLink]="['/dashboard/settings']" routerLinkActive="active">
+          <i class="fa-solid fa-gear"></i> <span>Settings</span>
+        </a>
+      </li>
+    </ul>
+
+    <div class="sidebar-footer">
+      <a (click)="authService.SignOut()" class="logout-link" style="cursor: pointer;">
+        <i class="fa-solid fa-right-from-bracket"></i> <span>Log Out</span>
+      </a>
+    </div>
+  </div>
+
+  <div class="dashboard-content">
+    <router-outlet></router-outlet>
+  </div>
+</div>

@@ -1,0 +1,169 @@
+:root {
+  /* Primary Theme Colors - Strawberry Milk Palette */
+  --strawberry-primary: #ff6fa8;
+  --strawberry-primary-dark: #ff3d82;
+  --strawberry-primary-light: #ffd6e8;
+  --strawberry-secondary: #ff4d8e;
+  --strawberry-accent: #c41a6b;
+  
+  /* Backgrounds */
+  --strawberry-bg-main: #f4f7f6;
+  --strawberry-bg-card: #ffffff;
+  --strawberry-bg-soft: #fff5f9;
+  --strawberry-bg-hover: #fff0f8;
+  --strawberry-bg-sidebar: #ff4d8e;
+  
+  /* Text Colors */
+  --strawberry-text-main: #333333;
+  --strawberry-text-dark: #2c3e50;
+  --strawberry-text-muted: #a08491;
+  --strawberry-text-contrast: #ffffff;
+  --strawberry-text-link: #ff6fa8;
+  
+  /* Interactive & Borders */
+  --strawberry-border: #ffd6e8;
+  --strawberry-border-light: rgba(255, 111, 168, 0.15);
+  --strawberry-shadow: rgba(255, 111, 168, 0.12);
+  --strawberry-focus: rgba(255, 111, 168, 0.4);
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&display=swap');
+@import "https://use.fontawesome.com/releases/v6.4.0/css/all.css";
+
+* {
+  box-sizing: border-box;
+  font-style: 'Quicksand', sans-serif;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  font-family: 'Quicksand', sans-serif;
+  background-color: #f4f7f6;
+  color: #333;
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Quicksand', sans-serif;
+  color: #2c3e50;
+  margin-top: 0;
+}
+
+.action-complete,
+.action-delete {
+  transition: transform 0.2s, background 0.2s;
+  cursor: pointer;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+}
+
+.action-complete {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.action-complete:hover {
+  background: #c8e6c9;
+  transform: scale(1.05);
+}
+
+.action-delete {
+  background: #ffebee;
+  color: #c62828;
+}
+
+.action-delete:hover {
+  background: #ffcdd2;
+  transform: scale(1.05);
+}
+
+button:focus,
+input:focus,
+select:focus,
+textarea:focus,
+a:focus {
+  outline: none !important;
+  box-shadow: 0 0 0 3px rgba(255, 111, 168, 0.25) !important;
+}
+
+
+.btn:focus,
+.btn-strawberry-success:focus,
+.btn-strawberry-danger:focus,
+.btn-strawberry-outline:focus {
+  box-shadow: 0 0 0 3px rgba(255, 111, 168, 0.4) !important;
+}
+
+.btn-premium {
+  background: #fff5f5;
+  color: #fa5252;
+  border: 2px solid #ffc9c9;
+  border-radius: 12px;
+  font-weight: 700;
+  padding: 10px 24px;
+  transition: all 0.23s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.btn-premium:hover {
+  background: #fa5252;
+  color: #fff;
+  border-color: #fa5252;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(250, 82, 82, 0.2);
+}
+
+.btn-premium:active {
+  transform: translateY(0);
+}
+
+.btn-premium-solid {
+  background: linear-gradient(135deg, #ff6fa8 0%, #ff3d82 100%);
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  font-weight: 800;
+  padding: 12px 28px;
+  transition: all 0.23s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(255, 61, 130, 0.2);
+}
+
+.btn-premium-solid:hover:not(:disabled) {
+  background: linear-gradient(135deg, #ff5a9e 0%, #e8005f 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(255, 61, 130, 0.3);
+}
+
+.btn-premium-solid:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.btn-premium-solid:disabled {
+  background: #f0a8c5;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.badge-premium {
+  background: #fff5f9;
+  color: #ff6fa8;
+  border: 1px solid #ffd6e8;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}

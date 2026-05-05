@@ -1,0 +1,76 @@
+<div class="displayTable">
+  <div class="displayTableCell">
+    <div class="authBlock">
+
+      <!-- Brand -->
+      <div class="brand-icon">
+        <h3>Create Account</h3>
+      </div>
+
+      <!-- Username -->
+      <div class="formGroup">
+        <div class="input-wrapper">
+          <input
+            type="text"
+            class="formControl"
+            placeholder="Username"
+            #userName
+            required
+          />
+          <span class="input-icon"><i class="fa-solid fa-user"></i></span>
+        </div>
+      </div>
+
+      <!-- Email -->
+      <div class="formGroup">
+        <div class="input-wrapper">
+          <input
+            type="email"
+            class="formControl"
+            placeholder="Email address"
+            #userEmail
+            required
+          />
+          <span class="input-icon"><i class="fa-solid fa-envelope"></i></span>
+        </div>
+      </div>
+
+      <!-- Password -->
+      <div class="formGroup">
+        <div class="input-wrapper">
+          <input
+            type="password"
+            class="formControl"
+            placeholder="Password"
+            #userPwd
+            required
+          />
+          <span class="input-icon"><i class="fa-solid fa-lock"></i></span>
+        </div>
+      </div>
+
+      <!-- Sign Up button -->
+      <div class="formGroup">
+        <input
+          type="button"
+          class="btn btnPrimary"
+          value="Sign Up"
+          (click)="authService.SignUp(userEmail.value, userPwd.value)"
+        />
+      </div>
+
+      <!-- Divider -->
+      <div class="formGroup">
+        <span class="or"><span class="orInner">Or</span></span>
+      </div>
+
+      <!-- Redirect -->
+      <div class="redirectToLogin">
+        <span>Already have an account?
+          <span class="redirect" routerLink="/sign-in">Log In</span>
+        </span>
+      </div>
+
+    </div><!-- /authBlock -->
+  </div>
+</div>

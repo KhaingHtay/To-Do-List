@@ -1,0 +1,66 @@
+<div class="displayTable">
+  <div class="displayTableCell">
+    <div class="authBlock">
+
+      <!-- Brand -->
+      <div class="brand-icon">
+        <h3>Welcome Back</h3>
+      </div>
+
+      <!-- Email -->
+      <div class="formGroup">
+        <div class="input-wrapper">
+          <input
+            type="text"
+            class="formControl"
+            placeholder="Email address"
+            #userName
+            required
+          />
+          <span class="input-icon"><i class="fa-solid fa-envelope"></i></span>
+        </div>
+      </div>
+
+      <!-- Password -->
+      <div class="formGroup">
+        <div class="input-wrapper">
+          <input
+            type="password"
+            class="formControl"
+            placeholder="Password"
+            #userPassword
+            required
+          />
+          <span class="input-icon"><i class="fa-solid fa-lock"></i></span>
+        </div>
+      </div>
+
+      <!-- Login button -->
+      <div class="formGroup">
+        <input
+          type="button"
+          class="btn btnPrimary"
+          value="Log In"
+          (click)="authService.SignIn(userName.value, userPassword.value)"
+        />
+      </div>
+
+      <!-- Divider -->
+      <div class="formGroup">
+        <span class="or"><span class="orInner">Or</span></span>
+      </div>
+
+      <!-- Forgot password -->
+      <div class="forgotPassword">
+        <span routerLink="/forgot-password">Forgot Password?</span>
+      </div>
+
+      <div class="redirectToLogin">
+      <span>Don't have an account?
+        <span class="redirect" routerLink="/register-user"> Sign Up</span>
+      </span>
+    </div>
+
+    </div>
+  </div>
+</div>

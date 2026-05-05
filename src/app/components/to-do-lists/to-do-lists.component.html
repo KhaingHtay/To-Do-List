@@ -1,0 +1,53 @@
+<div class="container mt-4">
+  <div class="row">
+    <div class="col-md-6 mx-auto">
+      <div class="card">
+        <div class="card-header strawberry-header text-white">
+          <h3 class="card-title">Create New Task</h3>
+        </div>
+        <div class="card-body p-4">
+          <form #todoForm="ngForm" (ngSubmit)="onSubmitPost(todoForm)">
+            <div class="mb-4">
+              <label for="title" class="form-label">Title</label>
+              <input
+                id="title"
+                type="text"
+                name="title"
+                class="form-control"
+                placeholder="What needs to be done?"
+                [(ngModel)]="postFormValues.title"
+                required
+                #titleField="ngModel"
+              />
+            </div>
+
+            <div class="mb-4">
+              <label for="summary" class="form-label">Summary</label>
+              <textarea
+                id="summary"
+                name="summary"
+                class="form-control"
+                rows="3"
+                placeholder="Add some details..."
+                [(ngModel)]="postFormValues.summary"
+                #summaryField="ngModel"
+              ></textarea>
+            </div>
+
+            <div class="d-flex gap-3 mt-2">
+              <button type="submit" class="btn-premium-solid" [disabled]="todoForm.invalid">
+                Save Task
+              </button>
+              <button type="button" class="btn-premium" (click)="cancelForm()">
+                Cancel
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+

@@ -1,0 +1,121 @@
+.card {
+  max-width: 800px;
+  margin: 0 auto;
+  border-radius: 12px;
+  border: 1px solid #ffd6e8;
+  background: #fff;
+  box-shadow: 0 4px 6px rgba(255, 111, 168, 0.05);
+  overflow: hidden;
+}
+
+.card-header.strawberry-header {
+  background: #ff6fa8;
+  border-bottom: 1px solid #ff4d8e;
+  padding: 15px 20px;
+}
+
+.card-title {
+  font-family: 'Nunito', sans-serif;
+  font-weight: 700;
+  font-size: 1.25rem;
+  color: white;
+  margin: 0;
+}
+
+.list-group-item {
+  border-color: #fff0f8;
+  padding: 12px 20px;
+  color: #5c1a3a;
+  font-weight: 500;
+}
+
+.btn-strawberry-success {
+  background: #fff;
+  color: #ff6fa8;
+  border: 1px solid #ffd6e8;
+  border-radius: 6px;
+  padding: 4px 10px;
+}
+
+.btn-strawberry-success:hover {
+  background: #ff6fa8;
+  color: #fff;
+}
+
+.btn-strawberry-danger {
+  background: #fff;
+  color: #f07aaa;
+  border: 1px solid #ffd6e8;
+  border-radius: 6px;
+  padding: 4px 10px;
+}
+
+.btn-strawberry-danger:hover {
+  background: #f07aaa;
+  color: #fff;
+}
+
+.btn {
+  height: 35px;
+  width: auto;
+  background-color: #FFF0F5; 
+  border: 2px solid #F9CCD9;
+  color: #FF6FA8; 
+  border-radius: 12px;
+  padding: 6px 16px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+  margin-left: 8px;
+}
+
+.btn:hover {
+  background-color: #FF6FA8; 
+  color: #FFFFFF;            
+  border-color: #FF6FA8;    
+  box-shadow: 0 4px 12px rgba(255, 111, 168, 0.2); 
+}
+
+
+.choice-two {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13.5px;
+}
+
+.edit-form {
+  background: #fffafa;
+  border-radius: 8px;
+  padding: 10px;
+  border: 1px dashed #ffd6e8;
+}
+
+.edit-form input, 
+.edit-form textarea {
+  border: 1px solid #ffd6e8;
+  border-radius: 8px;
+}
+
+.edit-form input:focus, 
+.edit-form textarea:focus {
+  border-color: #ff6fa8;
+  box-shadow: 0 0 0 0.2rem rgba(255, 111, 168, 0.1);
+}
+
+.strawberry-btn {
+  background-color: #ff6fa8 !important;
+  color: white !important;
+  border: none !important;
+}
+
+.strawberry-btn:hover {
+  background-color: #ff4d8e !important;
+  box-shadow: 0 4px 12px rgba(255, 111, 168, 0.3) !important;
+}
+
+.text-danger {
+  color: #f07aaa !important;
+}

@@ -1,0 +1,68 @@
+.card {
+  max-width: 800px;
+  margin: 0 auto;
+  border-radius: 12px;
+  border: 1px solid #ffd6e8;
+  background: #fff;
+  box-shadow: 0 4px 6px rgba(255, 111, 168, 0.05);
+  overflow: hidden;
+}
+
+.card-header.strawberry-header {
+  background: #f07aaa;
+  border-bottom: 1px solid #ffd6e8;
+  padding: 15px 20px;
+}
+
+.card-title {
+  font-family: 'Nunito', sans-serif;
+  font-weight: 700;
+  color: white;
+  margin: 0;
+  font-size: 1.25rem;
+}
+
+.list-group-item {
+  border-color: #fff0f8;
+  padding: 12px 20px;
+  color: #f0a8c5;
+  /* font-style: italic; */
+}
+
+.badge-strawberry {
+  background: #fff5f9;
+  color: #f07aaa;
+  border: 1px solid #ffd6e8;
+  padding: 3px 10px;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+
+/* i{
+  margin-left: 5px;
+} */
+
+.badge-premium {
+  height: auto;
+  width: auto;
+  background-color: #FFF0F5; 
+  border: 2px solid #F9CCD9;
+  color: #FF6FA8; 
+  border-radius: 12px;
+  padding: 6px 16px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+  margin-right: 5px;
+}
+
+.badge-premium:hover {
+  background-color: #FF6FA8; 
+  color: #FFFFFF;            
+  border-color: #FF6FA8;    
+  box-shadow: 0 4px 12px rgba(255, 111, 168, 0.2); 
+}

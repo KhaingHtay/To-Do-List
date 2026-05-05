@@ -1,0 +1,74 @@
+.card {
+  max-width: 600px;
+  margin: 0 auto;
+  border-radius: 12px;
+  border: 1px solid #ffd6e8;
+  background: #fff;
+  box-shadow: 0 4px 6px rgba(255, 111, 168, 0.05);
+}
+
+.card-header.strawberry-header {
+  background: #ff6fa8;
+  border-bottom: 1px solid #ff4d8e;
+  border-radius: 11px 11px 0 0;
+  padding: 15px 20px;
+}
+
+.card-title {
+  font-family: 'Nunito', sans-serif;
+  font-weight: 700;
+  color: white;
+  margin: 0;
+  font-size: 1.25rem;
+}
+
+.form-label {
+  font-family: 'Nunito', sans-serif;
+  font-weight: 600;
+  color: #ff6fa8;
+  margin-bottom: 4px;
+}
+
+.form-control {
+  border: 1px solid #ffd6e8;
+  border-radius: 8px;
+  background: #fff;
+  padding: 10px 14px;
+  color: #5c1a3a;
+}
+
+.form-control:focus {
+  border-color: #ff6fa8;
+  box-shadow: 0 0 0 3px rgba(255, 111, 168, 0.1);
+  outline: none;
+}
+
+.btn-strawberry-save {
+  padding: 10px 24px;
+  border-radius: 8px;
+  background: #ff6fa8;
+  color: white;
+  font-weight: 700;
+  border: none;
+}
+
+.btn-strawberry-save:hover:not(:disabled) {
+  background: #ff4d8e;
+}
+
+.btn-strawberry-cancel {
+  padding: 10px 24px;
+  border-radius: 8px;
+  background: transparent;
+  color: #f07aaa;
+  border: 1px solid #ffd6e8;
+  font-weight: 600;
+}
+
+.btn-strawberry-cancel:hover {
+  background: #fff5f9;
+}
+
+.btn-premium-solid{
+  margin-right: 12px;
+}

@@ -1,0 +1,122 @@
+.settings-card {
+  max-width: 500px;
+  margin: 0 auto;
+  border-radius: 12px;
+  border: 1px solid var(--strawberry-border);
+  background: var(--strawberry-bg-card);
+  box-shadow: 0 4px 12px var(--strawberry-shadow);
+  overflow: hidden;
+}
+
+.card-header.strawberry-header {
+  background: var(--strawberry-primary);
+  /* border-bottom: 2px solid var(--strawberry-secondary); */
+  padding: 15px 20px;
+}
+
+.card-title {
+  font-family: 'Nunito', sans-serif;
+  font-weight: 700;
+  color: white;
+  margin: 0;
+  font-size: 1.25rem;
+}
+
+.strawberry-text {
+  color: var(--strawberry-primary);
+  letter-spacing: 0.8px;
+}
+
+.settings-label i,
+.themed-item i {
+  color: var(--strawberry-primary);
+}
+
+.themed-item {
+  border-color: var(--strawberry-bg-hover) !important;
+  color: #5c1a3a;
+  font-weight: 500;
+  padding: 12px 0;
+  background: transparent;
+  transition: all 0.2s ease;
+}
+
+.themed-item:hover {
+  background-color: var(--strawberry-bg-soft);
+  color: var(--strawberry-accent);
+}
+
+
+.text-muted {
+  color: var(--strawberry-text-muted) !important;
+}
+
+/* Custom Toggle Switch Styles */
+.form-check-input:checked {
+  background-color: var(--strawberry-primary);
+  border-color: var(--strawberry-primary);
+}
+
+.form-check-input:focus {
+  border-color: var(--strawberry-primary);
+  box-shadow: 0 0 0 0.25rem var(--strawberry-focus);
+}
+
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 44px;
+  height: 24px;
+}
+
+.switch input { 
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #e0e0e0;
+  transition: .4s;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 18px;
+  width: 18px;
+  left: 3px;
+  bottom: 3px;
+  background-color: white;
+  transition: .4s;
+}
+
+input:checked + .slider {
+  background-color: var(--strawberry-primary);
+}
+
+input:focus + .slider {
+  box-shadow: 0 0 1px var(--strawberry-primary);
+}
+
+input:checked + .slider:before {
+  transform: translateX(20px);
+}
+
+.slider.round {
+  border-radius: 34px;
+}
+
+.slider.round:before {
+  border-radius: 50%;
+}
+
+i{
+  margin-left: 5px;
+}
